@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .animate{
+            width: 170px;
+            height: 190px;
+            background-color: aquamarine;
+            animation-duration: 2s;
+            animation-name: colourchange;
+            animation-iteration-count: 7;
+          
+        }
+       /* @keyframes colourchange {
+            from{
+                width: 170px;
+                height: 170px;
+                background-color: aquamarine;
+                top: 0px;
+                left: 0px;
+            }
+
+            to{
+                width: 250px;
+                height: 250px;
+                background-color: rgb(212, 127, 255);
+                top: 200px;
+                left: 200px;
+                  position: relative;
+            
+            
+        }*/
+    @keyframes colourchange {
+        0%{
+            top: 0px;
+            left: 0px;
+            background-color: aquamarine;
+            position: relative;
+        }
+        25%{
+            top: 0px;
+            left: 400px;
+            background-color: blue;
+    
+        }
+        50%{
+            top: 400px;
+            left: 400px;
+            background-color: rgb(252, 6, 104);
+
+        }
+        75%{
+            top: 400px;
+            left: 0px;
+            background-color: antiquewhite;
+        }
+        100%{
+            top: 0px;
+            left: 0px;
+            background-color: rgb(199, 132, 44);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="animate"></div>
+</body>
+</html>

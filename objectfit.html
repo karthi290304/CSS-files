@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+     }
+     
+     #container{
+        margin: 100px;
+        width: 200px;
+        height: 200px;
+        border: 2px solid red;
+     }
+     #container > img {
+        width: 200px;
+        height: 200px;
+        /*object-fit: fill;*/
+        /*object-fit: contain;*/
+        object-fit: cover;
+        
+      
+     }
+     </style>
+</head>
+<body>
+    <div id="container">
+    <img src="https://cdn.pixabay.com/photo/2025/02/14/22/12/hyena-9407501_1280.jpg" alt="">
+    </div>
+    
+</body>
+</html>
